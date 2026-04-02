@@ -21,7 +21,11 @@ const faqs = [
   },
   {
     q: "How can we start working together?",
-    a: "Reach out via email at cqlsysvishal@gmail.com or connect on LinkedIn. I'm open to full-time roles, contract work, and freelance projects.",
+    a: "Reach out via email at cqlsysvishal@gmail.com, connect on LinkedIn, or hire me directly on Fiverr at fiverr.com/vishalxvibe. I'm open to full-time roles, contract work, and freelance projects.",
+  },
+  {
+    q: "Are you available for freelance work?",
+    a: "Yes! I'm actively available for freelance projects. You can hire me on Fiverr at fiverr.com/vishalxvibe for Node.js backend development, full-stack web apps, real-time systems, and MERN stack projects starting from $50.",
   },
 ];
 
