@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { Server, Cloud, Database, Terminal } from "lucide-react";
+import profilePhoto from "@/assets/profile-photo.jpeg";
 
 const stats = [
   { icon: Terminal, label: "Years Experience", value: "4+" },
@@ -24,13 +25,22 @@ const AboutSection = () => {
           </h2>
         </motion.div>
 
-        <div className="grid md:grid-cols-2 gap-12 items-start">
+        <div className="grid md:grid-cols-2 gap-12 items-center">
           <motion.div
             initial={{ opacity: 0, x: -30 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.2 }}
           >
+            {/* Profile image for about section */}
+            <div className="mb-8 md:hidden">
+              <motion.div
+                whileHover={{ scale: 1.02 }}
+                className="w-48 h-48 mx-auto rounded-2xl overflow-hidden border border-primary/20 shadow-[var(--glow-primary)]"
+              >
+                <img src={profilePhoto} alt="Vishal Kashav" className="w-full h-full object-cover object-top" />
+              </motion.div>
+            </div>
             <p className="text-muted-foreground leading-relaxed mb-6 font-body">
               Experienced Node.js Backend Developer with 4+ years of expertise in designing and building scalable, 
               high-performance web applications and distributed systems. Proficient in Node.js, Express, MongoDB, 
@@ -51,14 +61,24 @@ const AboutSection = () => {
             className="grid grid-cols-2 gap-4"
           >
             {stats.map((stat, i) => (
-              <div
+              <motion.div
                 key={stat.label}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: 0.3 + i * 0.1 }}
+                whileHover={{ scale: 1.05, borderColor: "hsl(160, 100%, 45%)" }}
                 className="p-6 rounded-xl bg-card border border-border hover:glow-border transition-all duration-300"
               >
-                <stat.icon className="w-6 h-6 text-primary mb-3" />
+                <motion.div
+                  whileHover={{ rotate: 10 }}
+                  transition={{ type: "spring" }}
+                >
+                  <stat.icon className="w-6 h-6 text-primary mb-3" />
+                </motion.div>
                 <p className="font-mono text-2xl font-bold text-foreground">{stat.value}</p>
                 <p className="text-sm text-muted-foreground">{stat.label}</p>
-              </div>
+              </motion.div>
             ))}
           </motion.div>
         </div>

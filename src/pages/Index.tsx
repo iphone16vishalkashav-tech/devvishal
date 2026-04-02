@@ -4,6 +4,8 @@ import AboutSection from "@/components/AboutSection";
 import SkillsSection from "@/components/SkillsSection";
 import ExperienceSection from "@/components/ExperienceSection";
 import ProjectsSection from "@/components/ProjectsSection";
+import TestimonialsSection from "@/components/TestimonialsSection";
+import FAQSection from "@/components/FAQSection";
 import ContactSection from "@/components/ContactSection";
 
 const Index = () => {
@@ -15,6 +17,8 @@ const Index = () => {
       <SkillsSection />
       <ExperienceSection />
       <ProjectsSection />
+      <TestimonialsSection />
+      <FAQSection />
       <ContactSection />
       <footer className="py-8 border-t border-border text-center">
         <p className="font-mono text-xs text-muted-foreground">
