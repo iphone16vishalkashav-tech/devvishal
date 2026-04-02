@@ -124,15 +124,15 @@ const HeroSection = () => {
           </a>
         </motion.div>
 
-        <motion.a
-          href="#about"
+        <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 1.2, duration: 0.6 }}
-          className="absolute bottom-10 left-1/2 -translate-x-1/2 text-muted-foreground hover:text-primary transition-colors"
+          className="absolute bottom-10 left-1/2 -translate-x-1/2 text-muted-foreground hover:text-primary transition-colors cursor-pointer"
+          onClick={() => window.scrollTo({ top: window.innerHeight, behavior: 'smooth' })}
         >
           <ArrowDown className="w-6 h-6 animate-bounce" />
-        </motion.a>
+        </motion.div>
       </div>
     </section>
   );

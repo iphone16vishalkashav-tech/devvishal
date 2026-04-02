@@ -12,6 +12,22 @@ const blogPosts = [
     tags: ["Node.js", "Hiring", "Backend"],
   },
   {
+    slug: "fyntools-free-online-tools",
+    title: "FynTools: 90+ Free Online Tools for Developers & Businesses",
+    excerpt: "Discover FynTools — a comprehensive suite of 90+ free tools including calculators, converters, generators, and SEO utilities used by 100K+ users worldwide.",
+    date: "2026-03-25",
+    readTime: "10 min read",
+    tags: ["FynTools", "Productivity", "Free Tools"],
+  },
+  {
+    slug: "namezivo-ai-domain-name-generator",
+    title: "Namezivo: AI-Powered Domain Name Generator vs Competitors",
+    excerpt: "How Namezivo uses AI to generate creative domain names with instant availability checking. Compare with Nameboy, LeanDomainSearch, and more.",
+    date: "2026-03-22",
+    readTime: "8 min read",
+    tags: ["Namezivo", "AI", "Domains"],
+  },
+  {
     slug: "what-is-nodejs",
     title: "What is Node.js? A Complete Guide for Beginners",
     excerpt: "Learn what Node.js is, why it's the #1 choice for backend development, and how it powers real-time apps, APIs, and microservices at scale.",
