@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import heroBg from "@/assets/hero-bg.jpg";
 import profilePhoto from "@/assets/profile-photo.jpeg";
-import { Mail, Linkedin, ArrowDown, Download } from "lucide-react";
+import { Mail, Linkedin, ArrowDown, Download, Briefcase } from "lucide-react";
 
 const HeroSection = () => {
   return (
