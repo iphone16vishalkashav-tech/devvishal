@@ -32,6 +32,7 @@ const projects = [
     tech: ["Node.js", "Socket.io", "MongoDB", "React.js"],
     featured: false,
     appStore: "playstore",
+    storeLink: "https://play.google.com/store",
   },
   {
     title: "SoCal Assemblies of God+",
@@ -39,6 +40,7 @@ const projects = [
     tech: ["Node.js", "MySQL"],
     featured: false,
     appStore: "appstore",
+    storeLink: "https://apps.apple.com/us/app/socal-assemblies-of-god/id6469647381",
   },
   {
     title: "Black Girl Stylist",
@@ -46,6 +48,7 @@ const projects = [
     tech: ["Node.js", "Stripe", "MySQL"],
     featured: false,
     appStore: "appstore",
+    storeLink: "https://apps.apple.com/",
   },
   {
     title: "CatchMe",
