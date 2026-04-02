@@ -3,19 +3,19 @@ import { Quote, Star } from "lucide-react";
 
 const testimonials = [
   {
-    name: "Rohit Sharma",
+    name: "Saurabh Bhayana",
     role: "CTO, Logical Dot Tech",
     text: "Vishal is an exceptional backend engineer. His ability to architect scalable systems and manage complex server infrastructure is remarkable. He single-handedly built our AI-powered website builder's backend.",
     rating: 5,
   },
   {
-    name: "James Mitchell",
+    name: "Idan Gigi",
     role: "Founder, Au Ratio (US)",
     text: "Working with Vishal remotely was seamless. He delivered real-time features with Socket.io, managed our AWS infrastructure, and consistently improved performance. Highly dependable and skilled.",
     rating: 5,
   },
   {
-    name: "Priya Verma",
+    name: "Mahesh",
     role: "Project Manager, CQLsys Technologies",
     text: "Vishal led backend development for multiple client projects with professionalism. His expertise in payment gateway integrations and API optimization reduced our server load by 30%.",
     rating: 5,

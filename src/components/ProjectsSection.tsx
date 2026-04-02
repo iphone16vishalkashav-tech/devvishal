@@ -145,11 +145,16 @@ const ProjectsSection = () => {
                 </h3>
                 <div className="flex gap-2">
                   {project.appStore && (
-                    <span className="inline-flex items-center gap-1 text-xs font-mono text-secondary border border-secondary/30 rounded px-2 py-0.5">
-                      <Smartphone className="w-3 h-3" />
-                      {project.appStore === "playstore" ? "Play Store" : "App Store"}
-                    </span>
-                  )}
+                     <a
+                       href={project.storeLink}
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       className="inline-flex items-center gap-1 text-xs font-mono text-secondary border border-secondary/30 rounded px-2 py-0.5 hover:bg-secondary/10 hover:border-secondary/50 transition-colors"
+                     >
+                       <Smartphone className="w-3 h-3" />
+                       {project.appStore === "playstore" ? "Play Store" : "App Store"}
+                     </a>
+                   )}
                   {project.link && (
                     <a
                       href={project.link}
