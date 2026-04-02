@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import heroBg from "@/assets/hero-bg.jpg";
 import profilePhoto from "@/assets/profile-photo.jpeg";
-import { Mail, Linkedin, ArrowDown, Download } from "lucide-react";
+import { Mail, Linkedin, ArrowDown, Download, Briefcase } from "lucide-react";
 
 const HeroSection = () => {
   return (
@@ -100,10 +100,18 @@ const HeroSection = () => {
             <Mail className="w-4 h-4" /> Get in Touch
           </a>
           <a
-            href="https://www.linkedin.com/in/vishal-k-4b7043165"
+            href="https://www.fiverr.com/vishalxvibe/"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-lg border border-primary/40 text-primary font-mono text-sm font-semibold hover:bg-primary/10 hover:scale-105 transition-all duration-300"
+          >
+            <Briefcase className="w-4 h-4" /> Hire Me
+          </a>
+          <a
+            href="https://www.linkedin.com/in/vishal-k-4b7043165"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 px-6 py-3 rounded-lg border border-border text-muted-foreground font-mono text-sm font-semibold hover:border-primary/40 hover:text-primary hover:scale-105 transition-all duration-300"
           >
             <Linkedin className="w-4 h-4" /> LinkedIn
           </a>
