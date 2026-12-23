@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { Link } from "react-router-dom";
 import heroBg from "@/assets/hero-bg.jpg";
 import profilePhoto from "@/assets/profile-photo.jpeg";
 import { Mail, Linkedin, ArrowDown, Download, Briefcase } from "lucide-react";
@@ -56,7 +57,7 @@ const HeroSection = () => {
           transition={{ duration: 0.5, delay: 0.3 }}
           className="font-mono text-primary text-sm md:text-base mb-4 tracking-widest uppercase"
         >
-          {'> hello world'}
+          Open to full-time backend roles
         </motion.p>
 
         <motion.h1
@@ -75,7 +76,7 @@ const HeroSection = () => {
           transition={{ duration: 0.6, delay: 0.5 }}
           className="text-xl md:text-2xl text-muted-foreground mb-2 font-body"
         >
-          Senior Backend Engineer
+          Backend Software Engineer | Node.js & Cloud
         </motion.p>
 
         <motion.p
@@ -84,7 +85,7 @@ const HeroSection = () => {
           transition={{ duration: 0.6, delay: 0.6 }}
           className="font-mono text-sm md:text-base text-primary/80 mb-10"
         >
-          Node.js · AWS · Scalable Systems · DevOps
+          Nearly 5 years of experience · Node.js · AWS · Redis · DevOps
         </motion.p>
 
         <motion.div
@@ -99,14 +100,12 @@ const HeroSection = () => {
           >
             <Mail className="w-4 h-4" /> Get in Touch
           </a>
-          <a
-            href="https://www.fiverr.com/vishalxvibe/"
-            target="_blank"
-            rel="noopener noreferrer"
+          <Link
+            to="/projects"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-lg border border-primary/40 text-primary font-mono text-sm font-semibold hover:bg-primary/10 hover:scale-105 transition-all duration-300"
           >
-            <Briefcase className="w-4 h-4" /> Hire Me
-          </a>
+            <Briefcase className="w-4 h-4" /> View Projects
+          </Link>
           <a
             href="https://www.linkedin.com/in/vishal-k-4b7043165"
             target="_blank"
@@ -120,19 +119,13 @@ const HeroSection = () => {
             download
             className="inline-flex items-center gap-2 px-6 py-3 rounded-lg border border-secondary/40 text-secondary font-mono text-sm font-semibold hover:bg-secondary/10 hover:scale-105 transition-all duration-300"
           >
-            <Download className="w-4 h-4" /> Resume
+            <Download className="w-4 h-4" /> Download Resume
           </a>
         </motion.div>
 
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ delay: 1.2, duration: 0.6 }}
-          className="absolute bottom-10 left-1/2 -translate-x-1/2 text-muted-foreground hover:text-primary transition-colors cursor-pointer"
-          onClick={() => window.scrollTo({ top: window.innerHeight, behavior: 'smooth' })}
-        >
-          <ArrowDown className="w-6 h-6 animate-bounce" />
-        </motion.div>
+        <a href="#about" aria-label="More about Vishal" className="inline-flex mt-10 text-muted-foreground hover:text-primary transition-colors">
+          <ArrowDown className="w-6 h-6" />
+        </a>
       </div>
     </section>
   );

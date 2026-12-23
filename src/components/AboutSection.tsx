@@ -1,90 +1,35 @@
 import { motion } from "framer-motion";
-import { Server, Cloud, Database, Terminal } from "lucide-react";
-import profilePhoto from "@/assets/profile-photo.jpeg";
+import { Server, Cloud, Database, GraduationCap } from "lucide-react";
 
-const stats = [
-  { icon: Terminal, label: "Years Experience", value: "4+" },
-  { icon: Server, label: "Production Systems", value: "15+" },
-  { icon: Cloud, label: "Cloud Deployments", value: "20+" },
-  { icon: Database, label: "APIs Built", value: "50+" },
+const strengths = [
+  { icon: Server, title: "Backend engineering", description: "REST APIs, real-time applications and AI-powered SaaS." },
+  { icon: Database, title: "Data & performance", description: "MongoDB, MySQL, Redis caching and query optimization." },
+  { icon: Cloud, title: "Production ownership", description: "AWS, Linux, CI/CD, VPS infrastructure and deployments." },
+  { icon: GraduationCap, title: "Education", description: "Diploma in Computer Engineering, 2016–2019 · Dr. B. R. Ambedkar Government Polytechnic, Ambota." },
 ];
 
-const AboutSection = () => {
-  return (
-    <section id="about" className="py-24 relative">
-      <div className="container mx-auto px-6">
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          className="mb-16"
-        >
-          <p className="font-mono text-primary text-sm mb-2">{'// about'}</p>
-          <h2 className="font-mono text-3xl md:text-4xl font-bold text-foreground">
-            Who I <span className="text-gradient">Am</span>
-          </h2>
-        </motion.div>
-
-        <div className="grid md:grid-cols-2 gap-12 items-center">
-          <motion.div
-            initial={{ opacity: 0, x: -30 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.2 }}
-          >
-            {/* Profile image for about section */}
-            <div className="mb-8 md:hidden">
-              <motion.div
-                whileHover={{ scale: 1.02 }}
-                className="w-48 h-48 mx-auto rounded-2xl overflow-hidden border border-primary/20 shadow-[var(--glow-primary)]"
-              >
-                <img src={profilePhoto} alt="Vishal Kashav" className="w-full h-full object-cover object-top" />
-              </motion.div>
-            </div>
-            <p className="text-muted-foreground leading-relaxed mb-6 font-body">
-              Experienced Node.js Backend Developer with 4+ years of expertise in designing and building scalable, 
-              high-performance web applications and distributed systems. Proficient in Node.js, Express, MongoDB, 
-              and MySQL, with strong experience in RESTful API development, system architecture, and server-side optimization.
-            </p>
-            <p className="text-muted-foreground leading-relaxed font-body">
-              Skilled in AWS cloud infrastructure, CI/CD pipelines, Redis caching, Bull queues, and end-to-end server 
-              management. Built production-grade applications including an AI-powered website builder, real-time systems, 
-              and automation tools serving thousands of users.
-            </p>
-          </motion.div>
-
-          <motion.div
-            initial={{ opacity: 0, x: 30 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.3 }}
-            className="grid grid-cols-2 gap-4"
-          >
-            {stats.map((stat, i) => (
-              <motion.div
-                key={stat.label}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: 0.3 + i * 0.1 }}
-                whileHover={{ scale: 1.05, borderColor: "hsl(160, 100%, 45%)" }}
-                className="p-6 rounded-xl bg-card border border-border hover:glow-border transition-all duration-300"
-              >
-                <motion.div
-                  whileHover={{ rotate: 10 }}
-                  transition={{ type: "spring" }}
-                >
-                  <stat.icon className="w-6 h-6 text-primary mb-3" />
-                </motion.div>
-                <p className="font-mono text-2xl font-bold text-foreground">{stat.value}</p>
-                <p className="text-sm text-muted-foreground">{stat.label}</p>
-              </motion.div>
-            ))}
-          </motion.div>
+const AboutSection = () => (
+  <section id="about" className="py-20">
+    <div className="container mx-auto px-6">
+      <h2 className="font-mono text-3xl md:text-4xl font-bold text-foreground mb-10">About <span className="text-gradient">Me</span></h2>
+      <div className="grid lg:grid-cols-2 gap-10 items-start">
+        <div className="space-y-5 text-muted-foreground font-body leading-relaxed">
+          <p>I'm a Backend Software Engineer based in Una, Himachal Pradesh, with nearly 5 years of professional experience building scalable REST APIs, real-time applications and AI-powered SaaS platforms.</p>
+          <p>I specialize in Node.js, Express.js, MongoDB, MySQL, Redis and asynchronous job processing. I also manage cloud infrastructure and production deployments, with hands-on experience in AWS, Linux, Nginx and CI/CD.</p>
+          <p>I'm looking for a long-term, full-time backend engineering role. I'm available to join immediately and open to remote roles across India or hybrid opportunities in Mohali, Chandigarh and Himachal Pradesh.</p>
+          <p className="text-sm"><strong className="text-foreground">Languages:</strong> English, Hindi and Punjabi.</p>
+        </div>
+        <div className="grid sm:grid-cols-2 gap-4">
+          {strengths.map(({icon: Icon, title, description}) => (
+            <motion.div key={title} whileHover={{ y: -3 }} className="p-5 rounded-xl bg-card border border-border">
+              <Icon className="w-6 h-6 text-primary mb-3" aria-hidden="true" />
+              <h3 className="font-mono text-base font-semibold text-foreground mb-2">{title}</h3>
+              <p className="text-sm text-muted-foreground leading-relaxed">{description}</p>
+            </motion.div>
+          ))}
         </div>
       </div>
-    </section>
-  );
-};
-
+    </div>
+  </section>
+);
 export default AboutSection;

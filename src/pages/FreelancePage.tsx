@@ -6,9 +6,9 @@ import FAQSection from "@/components/FAQSection";
 const FreelancePage = () => (
   <div className="min-h-screen bg-background">
     <Helmet>
-      <title>Hire Vishal Kashav | Freelance Node.js Developer on Fiverr</title>
-      <meta name="description" content="Hire Vishal Kashav for freelance Node.js, MERN stack, and backend development. Available on Fiverr. Full-stack web apps, APIs, real-time systems starting from $50." />
-      <link rel="canonical" href="https://devvishal.lovable.app/freelance" />
+      <title>Availability | Vishal Kashav – Backend Software Engineer</title>
+      <meta name="description" content="Vishal Kashav is available immediately for permanent, full-time Node.js and backend engineering roles, remote in India or hybrid in Mohali, Chandigarh and Himachal Pradesh." />
+      <link rel="canonical" href="https://vishal.namezivo.com/freelance" />
     </Helmet>
     <Navbar />
     <div className="pt-20">

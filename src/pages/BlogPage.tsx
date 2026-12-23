@@ -7,7 +7,7 @@ const BlogPage = () => (
     <Helmet>
       <title>Blog | Vishal Kashav — Node.js, AWS, Backend Engineering Articles</title>
       <meta name="description" content="Read articles on Node.js development, AWS deployment, MERN stack, REST API design, and backend engineering best practices by Vishal Kashav." />
-      <link rel="canonical" href="https://devvishal.lovable.app/blog" />
+      <link rel="canonical" href="https://vishal.namezivo.com/blog" />
     </Helmet>
     <Navbar />
     <div className="pt-20">

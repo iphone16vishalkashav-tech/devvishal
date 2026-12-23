@@ -25,10 +25,10 @@ const BlogPost = () => {
       <Helmet>
         <title>{post.title} | Vishal Kashav Blog</title>
         <meta name="description" content={post.content.replace(/<[^>]+>/g, '').replace(/[#*\n]/g, ' ').trim().slice(0, 155)} />
-        <link rel="canonical" href={`https://devvishal.lovable.app/blog/${slug}`} />
+        <link rel="canonical" href={`https://vishal.namezivo.com/blog/${slug}`} />
         <meta property="og:title" content={post.title} />
         <meta property="og:type" content="article" />
-        <meta property="og:url" content={`https://devvishal.lovable.app/blog/${slug}`} />
+        <meta property="og:url" content={`https://vishal.namezivo.com/blog/${slug}`} />
         <meta name="author" content="Vishal Kashav" />
         <meta property="article:published_time" content={post.date} />
         <meta property="article:tag" content={post.tags.join(', ')} />
@@ -104,15 +104,13 @@ const BlogPost = () => {
 
         {/* CTA */}
         <div className="mt-16 p-8 rounded-xl bg-card border border-border text-center">
-          <h3 className="font-mono text-xl font-bold text-foreground mb-2">Need a Senior Node.js Developer?</h3>
-          <p className="text-sm text-muted-foreground mb-6">I'm available for freelance and full-time opportunities.</p>
+          <h3 className="font-mono text-xl font-bold text-foreground mb-2">Looking for a Backend Software Engineer?</h3>
+          <p className="text-sm text-muted-foreground mb-6">I'm available for permanent, full-time backend engineering roles.</p>
           <div className="flex flex-wrap gap-3 justify-center">
             <Link to="/contact" className="px-6 py-3 rounded-lg bg-primary text-primary-foreground font-mono text-sm font-semibold hover:shadow-[var(--glow-primary)] transition-shadow">
               Get in Touch
             </Link>
-            <a href="https://www.fiverr.com/vishalxvibe/" target="_blank" rel="noopener noreferrer" className="px-6 py-3 rounded-lg border border-primary/40 text-primary font-mono text-sm font-semibold hover:bg-primary/10 transition-colors">
-              Hire on Fiverr
-            </a>
+            <Link to="/projects" className="px-6 py-3 rounded-lg border border-primary/40 text-primary font-mono text-sm font-semibold hover:bg-primary/10 transition-colors">View projects</Link>
           </div>
         </div>
       </article>

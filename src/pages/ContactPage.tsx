@@ -5,9 +5,9 @@ import ContactSection from "@/components/ContactSection";
 const ContactPage = () => (
   <div className="min-h-screen bg-background">
     <Helmet>
-      <title>Contact Vishal Kashav | Hire a Senior Node.js Developer</title>
-      <meta name="description" content="Get in touch with Vishal Kashav for backend development, freelance projects, or full-time roles. Email: cqlsysvishal@gmail.com. Based in Himachal Pradesh, India." />
-      <link rel="canonical" href="https://devvishal.lovable.app/contact" />
+      <title>Contact Vishal Kashav | Backend Software Engineer</title>
+      <meta name="description" content="Get in touch with Vishal Kashav for permanent backend development roles. Email: cqlsysvishal@gmail.com. Based in Himachal Pradesh, India." />
+      <link rel="canonical" href="https://vishal.namezivo.com/contact" />
     </Helmet>
     <Navbar />
     <div className="pt-20">

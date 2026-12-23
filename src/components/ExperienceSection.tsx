@@ -3,14 +3,14 @@ import { motion } from "framer-motion";
 const experiences = [
   {
     role: "MERN Stack Developer & DevOps",
-    company: "Logical Dot Tech",
+    company: "Logical Dot Tech, Mohali",
     location: "Remote",
-    period: "Nov 2024 – Present",
+    period: "Sep 2024 – Aug 2026",
     highlights: [
       "Architected an AI-powered SaaS website builder using Node.js and Next.js",
       "Implemented Redis caching, Bull queues, and background workers for bulk publishing",
       "Managed complete server infrastructure including VPS, Nginx, and one-click deployments",
-      "Optimized SEO with SSR-based Next.js architecture",
+      "Built reusable monorepo architecture and real-time Socket.io features; improved SEO through Next.js SSR and structured data",
     ],
   },
   {
@@ -20,17 +20,17 @@ const experiences = [
     period: "Jan 2024 – Jul 2024",
     highlights: [
       "Enhanced scalability and performance of MERN stack applications",
-      "Led real-time communication features using Socket.io",
+      "Implemented real-time communication using Socket.io",
       "Managed AWS & Kamatera server configurations, improving uptime",
     ],
   },
   {
     role: "Node.js Developer",
     company: "CQLsys Technologies",
-    location: "On-site",
+    location: "India",
     period: "Dec 2021 – Jan 2024",
     highlights: [
-      "Spearheaded backend development for multiple client applications",
+      "Led backend development for multiple client applications using Node.js and Express.js",
       "Integrated Stripe, PayPal, and Razorpay payment gateways",
       "Reduced server load times by 30% through optimization",
       "Implemented scalable solutions using MongoDB and MySQL",

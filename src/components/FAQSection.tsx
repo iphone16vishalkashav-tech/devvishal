@@ -3,30 +3,11 @@ import { useState } from "react";
 import { ChevronDown } from "lucide-react";
 
 const faqs = [
-  {
-    q: "What technologies do you specialize in?",
-    a: "I specialize in Node.js, Express.js, MongoDB, MySQL, Redis, AWS (EC2, S3), and DevOps tools like Nginx, PM2, and CI/CD pipelines. I also have experience with React.js and Next.js for full-stack development.",
-  },
-  {
-    q: "Are you open to remote work?",
-    a: "Yes! I have extensive experience working remotely with US-based and international teams. I'm comfortable with async communication and different time zones.",
-  },
-  {
-    q: "What kind of projects have you built?",
-    a: "I've built AI-powered SaaS platforms, real-time multiplayer games, salon booking apps, ID card makers, domain name generators, and 90+ utility tools. My projects serve thousands of users in production.",
-  },
-  {
-    q: "Do you handle DevOps and server management?",
-    a: "Absolutely. I manage complete server infrastructure including VPS setup, Nginx/Apache configuration, domain/DNS management, SSL certificates, and automated deployments via FTP/SSH/cPanel.",
-  },
-  {
-    q: "How can we start working together?",
-    a: "Reach out via email at cqlsysvishal@gmail.com, connect on LinkedIn, or hire me directly on Fiverr at fiverr.com/vishalxvibe. I'm open to full-time roles, contract work, and freelance projects.",
-  },
-  {
-    q: "Are you available for freelance work?",
-    a: "Yes! I'm actively available for freelance projects. You can hire me on Fiverr at fiverr.com/vishalxvibe for Node.js backend development, full-stack web apps, real-time systems, and MERN stack projects starting from $50.",
-  },
+  { q: "What technologies do you specialize in?", a: "Node.js, Express.js, NestJS, MongoDB, MySQL, Redis, REST APIs and Socket.io, with hands-on cloud and CI/CD experience." },
+  { q: "Are you open to remote and hybrid work?", a: "Yes. I'm open to remote roles in India or hybrid roles in Mohali, Chandigarh and Himachal Pradesh." },
+  { q: "What kind of projects have you built?", a: "AI-powered SaaS, service marketplaces, real-time applications, payment integrations and developer tools. See the selected projects for details." },
+  { q: "Do you handle production infrastructure?", a: "Yes. I've managed AWS, VPS, Nginx/Apache, DNS, PM2, Linux and automated deployments." },
+  { q: "When can you join?", a: "I am available immediately for permanent, full-time day-shift opportunities." },
 ];
 
 const FAQSection = () => {

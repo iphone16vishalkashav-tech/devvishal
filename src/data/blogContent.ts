@@ -28,206 +28,64 @@ Socket.io, WebSockets, Server-Sent Events — building real-time features requir
 
 ## Key Skills to Look For
 
-- **4+ years of Node.js experience** in production environments
+- **nearly 5 years of Node.js experience** in production environments
 - **Express.js / NestJS** framework expertise
-- **MongoDB, MySQL, PostgreSQL** database management
+- **MongoDB, MySQL** database management
 - **Redis caching** and **Bull Queue** for background jobs
 - **AWS / GCP** cloud infrastructure
-- **Docker, CI/CD, Nginx** for DevOps
+- **CI/CD, GitHub Actions, Nginx** for DevOps
 - **Payment gateway integrations** (Stripe, PayPal, Razorpay)
 
 ## Why Choose Vishal Kashav?
 
-With 4+ years of hands-on experience building scalable backend systems, I've worked with US-based startups and Indian companies alike. From AI-powered SaaS platforms to real-time multiplayer games, I bring the expertise needed to build robust, production-ready applications.
+With nearly 5 years of hands-on experience building scalable backend systems, I've worked with US-based startups and Indian companies alike. From AI-powered SaaS platforms to real-time multiplayer games, I bring the expertise needed to build robust, production-ready applications.
 
-**Ready to hire?** [Get in touch](/contact) or [hire me on Fiverr](https://www.fiverr.com/vishalxvibe/).
+**Interested in working together?** [Get in touch](/contact).
     `,
   },
   "fyntools-free-online-tools": {
-    title: "FynTools: 90+ Free Online Tools for Developers & Businesses",
+    title: "FynTools: Free Online Tools for Developers & Businesses",
     date: "2026-03-25",
-    readTime: "10 min read",
+    readTime: "2 min read",
     tags: ["FynTools", "Productivity", "Free Tools"],
     content: `
 ## What is FynTools?
 
-[FynTools](https://fyntools.com) is a comprehensive suite of **90+ free online tools** designed for developers, marketers, students, and businesses. Built by Vishal Kashav, FynTools serves **100,000+ happy users** with tools spanning finance, development, SEO, text manipulation, image processing, and more — all completely free, no signup required.
+[FynTools](https://fyntools.com/) is an independent online utility platform that I built for developers, businesses and individuals. It offers browser-based tools for developer workflows, text manipulation, file utilities, calculators and everyday tasks.
 
-## Why I Built FynTools
+## Selected features
 
-As a developer, I constantly needed quick utility tools — unit converters, JSON formatters, color pickers, hash generators. Most existing tool websites were cluttered with ads, slow to load, and required signups. I built FynTools to be **fast, clean, and ad-light** — a one-stop toolkit that respects the user's time.
+- JSON formatting and validation, encoding and decoding tools
+- URL shortening and QR code generation
+- Text utilities, unit converters and calculators
+- Image and PDF utilities
 
-## Key Tool Categories
+## Engineering focus
 
-### Financial & Calculator Tools
-- Loan EMI Calculator
-- SIP & Compound Interest Calculator
-- GST Calculator
-- Percentage Calculator
-- Age Calculator
-- BMI Calculator
+The product is built to make common utilities accessible with clear interfaces and search-friendly pages. My work includes product development, web delivery and ongoing maintenance.
 
-### Developer Tools
-- JSON Formatter & Validator
-- Base64 Encoder/Decoder
-- URL Encoder/Decoder
-- Hash Generator (MD5, SHA-256)
-- Regex Tester
-- Code Minifier (HTML, CSS, JS)
-
-### SEO & Marketing Tools
-- Meta Tag Generator
-- Open Graph Preview
-- Keyword Density Checker
-- Sitemap Generator
-- Robots.txt Generator
-
-### Text & Content Tools
-- Word Counter
-- Lorem Ipsum Generator
-- Case Converter
-- Text Diff Checker
-- Slug Generator
-
-### Image & Media Tools
-- Image Compressor
-- Image Resizer
-- Color Picker
-- Favicon Generator
-- QR Code Generator
-
-## FynTools vs Competitors
-
-| Feature | FynTools | SmallSEOTools | Tool.io | OnlineTools |
-|---------|----------|---------------|---------|-------------|
-| Total Tools | 90+ | 50+ | 30+ | 40+ |
-| Free to Use | ✅ Yes | Partial | Partial | ✅ Yes |
-| No Signup Required | ✅ Yes | ❌ No | ✅ Yes | ❌ No |
-| Ad-Light Experience | ✅ Yes | ❌ Heavy ads | ❌ Heavy ads | ❌ Heavy ads |
-| Mobile Friendly | ✅ Yes | Partial | ✅ Yes | Partial |
-| Page Load Speed | < 1s | 3-5s | 2-3s | 2-4s |
-| Developer Tools | ✅ 20+ | ❌ Limited | ✅ 10+ | ❌ Few |
-| Financial Tools | ✅ 15+ | ❌ None | ❌ None | ❌ None |
-| API Access | Coming Soon | ❌ No | ❌ No | ❌ No |
-| Open Source | Planned | ❌ No | ❌ No | ❌ No |
-
-## Tech Stack Behind FynTools
-
-- **Frontend**: React.js with server-side rendering for SEO
-- **Backend**: Node.js with Express.js
-- **Database**: MongoDB for analytics and user preferences
-- **Hosting**: AWS EC2 with Nginx reverse proxy
-- **CDN**: CloudFront for global fast delivery
-
-## Growth & Metrics
-
-- **100,000+ monthly active users**
-- **90+ tools** and growing
-- **< 1 second** average page load time
-- **0 mandatory signups** — use any tool instantly
-- Users from **150+ countries**
-
-## What's Next for FynTools?
-
-- API access for developers to integrate tools programmatically
-- Chrome extension for quick access
-- AI-powered tools (text summarizer, code explainer)
-- Community-requested tools voting system
-
-**Try FynTools now:** [fyntools.com](https://fyntools.com)
-
-Want a similar tool platform built? [Hire me](/freelance) for your project.
+[Explore FynTools](https://fyntools.com/).
     `,
   },
   "namezivo-ai-domain-name-generator": {
-    title: "Namezivo: AI-Powered Domain Name Generator vs Competitors",
+    title: "Namezivo: AI-Powered Domain Name Generator",
     date: "2026-03-22",
-    readTime: "8 min read",
+    readTime: "2 min read",
     tags: ["Namezivo", "AI", "Domains"],
     content: `
 ## What is Namezivo?
 
-[Namezivo](https://namezivo.com) is an **AI-powered domain name generator** that helps entrepreneurs, startups, and businesses find the perfect domain name. Simply enter keywords describing your business, and Namezivo generates creative, brandable domain names with **instant availability checking** across all major registrars.
+[Namezivo](https://namezivo.com/) is an online domain name suggestion and bulk availability checking tool.
 
-## The Problem Namezivo Solves
+## What the tool provides
 
-Finding a good domain name in 2026 is harder than ever. Most short, memorable .com domains are taken. Entrepreneurs spend hours brainstorming and manually checking availability. Namezivo automates this process using **AI-driven name generation** combined with **real-time WHOIS lookups**.
+- Brand and domain name suggestions from keywords or business ideas
+- Bulk domain availability checks
+- Support for a range of domain extensions
 
-## Key Features
+Domain availability can change, so confirm the final result with an accredited registrar before registering a domain.
 
-### AI-Powered Name Generation
-Namezivo uses advanced algorithms to generate domain names based on your keywords. It creates combinations using:
-- Portmanteau (blending words)
-- Prefixes & suffixes
-- Rhyming patterns
-- Industry-specific terminology
-- Trending naming conventions
-
-### Bulk Domain Checking
-Check up to **500 domains at once** — a feature most competitors charge premium prices for. Enter a list of domains and get instant availability status for all of them.
-
-### Multiple TLD Support
-Check availability across:
-- .com, .net, .org, .io
-- .co, .ai, .app, .dev
-- Country-specific TLDs (.in, .uk, .de)
-
-### Smart Filtering
-Filter results by:
-- Domain length
-- TLD type
-- Availability status
-- Name style (brandable, keyword-rich, short)
-
-## Namezivo vs Competitors
-
-| Feature | Namezivo | Nameboy | LeanDomainSearch | Panabee | DomainWheel |
-|---------|----------|---------|------------------|---------|-------------|
-| AI Generation | ✅ Advanced | ❌ Basic combos | ❌ Prefix/suffix only | ✅ Basic AI | ❌ Random |
-| Bulk Check | ✅ 500 at once | ❌ One by one | ❌ One by one | ❌ No | ❌ No |
-| Free to Use | ✅ Yes | ✅ Yes | ✅ Yes | ✅ Yes | ✅ Yes |
-| Multiple TLDs | ✅ 20+ TLDs | ❌ .com only | ❌ .com only | ✅ 5 TLDs | ✅ 10 TLDs |
-| Instant WHOIS | ✅ Real-time | ❌ Redirect | ✅ Yes | ❌ Slow | ✅ Yes |
-| Brand Name Ideas | ✅ Yes | ❌ No | ❌ No | ✅ Yes | ❌ No |
-| Social Handle Check | Coming Soon | ❌ No | ❌ No | ✅ Yes | ❌ No |
-| No Signup Required | ✅ Yes | ✅ Yes | ✅ Yes | ✅ Yes | ✅ Yes |
-| Mobile Friendly | ✅ Yes | Partial | ✅ Yes | ✅ Yes | ✅ Yes |
-| Export Results | ✅ CSV/JSON | ❌ No | ❌ No | ❌ No | ❌ No |
-
-## Tech Stack
-
-- **Frontend**: Next.js with SSR for SEO-optimized pages
-- **Backend**: Node.js with Express.js
-- **Database**: MySQL for domain data and search analytics
-- **Domain Checking**: Custom WHOIS integration with caching
-- **AI Engine**: Custom algorithm with keyword analysis
-
-## Who Is Namezivo For?
-
-- **Entrepreneurs** starting a new business
-- **Startups** looking for a brandable domain
-- **Domain investors** checking bulk availability
-- **Agencies** helping clients with branding
-- **Developers** building side projects
-
-## Real Results
-
-- **10,000+ domains generated** monthly
-- **Average 3 seconds** to generate 50+ suggestions
-- **Users from 80+ countries**
-- **Zero cost** — completely free to use
-
-## What's Coming Next?
-
-- Social media handle availability checking
-- Logo mockup generation with domain
-- Domain price comparison across registrars
-- Saved searches and watchlists
-- Premium AI model for better suggestions
-
-**Try Namezivo now:** [namezivo.com](https://namezivo.com)
-
-Need a custom domain tool or web app built? [Contact me](/contact) or [hire me on Fiverr](https://www.fiverr.com/vishalxvibe/).
+[Explore Namezivo](https://namezivo.com/).
     `,
   },
   "what-is-nodejs": {
@@ -333,7 +191,7 @@ Node.js is the clear winner for real-time applications. Socket.io, WebSockets, a
 
 For most modern web applications, **Node.js is the better choice** for backend development. Its performance, scalability, and the ability to use JavaScript across the stack make it the go-to solution for startups and enterprises alike.
 
-Need help building your Node.js backend? [Hire me on Fiverr](https://www.fiverr.com/vishalxvibe/) or [get in touch](/contact).
+[Get in touch](/contact) about backend engineering opportunities.
     `,
   },
   "build-scalable-apis-nodejs": {
@@ -344,7 +202,7 @@ Need help building your Node.js backend? [Hire me on Fiverr](https://www.fiverr.
     content: `
 ## Building Production-Ready APIs
 
-Creating a REST API is easy. Building one that scales to millions of requests is the challenge. Here's my approach after 4+ years of building APIs for production.
+Creating a REST API is easy. Building one that scales to millions of requests is the challenge. Here's my approach after nearly 5 years of building APIs for production.
 
 ## Architecture Principles
 
@@ -524,9 +382,9 @@ Node.js powers the server:
 - **AI-powered SaaS website builder** — Handles bulk website generation at scale
 - **Real-time multiplayer games** — Socket.io for live interactions
 - **E-commerce platforms** — Stripe/PayPal payment integration
-- **90+ utility tools** — FynTools.com serving 100K+ users
+- **Online utility platform** — FynTools
 
-Ready to build your MERN stack application? [Hire me](/contact) or visit my [Fiverr profile](https://www.fiverr.com/vishalxvibe/).
+[Get in touch](/contact) to discuss backend engineering opportunities.
     `,
   },
 };

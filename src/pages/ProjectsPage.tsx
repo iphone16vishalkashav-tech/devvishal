@@ -5,9 +5,9 @@ import ProjectsSection from "@/components/ProjectsSection";
 const ProjectsPage = () => (
   <div className="min-h-screen bg-background">
     <Helmet>
-      <title>Projects & Portfolio | Vishal Kashav — FynTools, Namezivo & More</title>
-      <meta name="description" content="Explore Vishal Kashav's portfolio: FynTools (90+ tools, 100K users), Namezivo (AI domain generator), Smartly Build (AI SaaS), and mobile apps on App Store & Play Store." />
-      <link rel="canonical" href="https://devvishal.lovable.app/projects" />
+      <title>Projects & Portfolio | Vishal Kashav — Go4Task, FynTools & SaaS</title>
+      <meta name="description" content="Explore Go4Task, FynTools, Smartly Build and selected production backend projects by Vishal Kashav." />
+      <link rel="canonical" href="https://vishal.namezivo.com/projects" />
     </Helmet>
     <Navbar />
     <div className="pt-20">

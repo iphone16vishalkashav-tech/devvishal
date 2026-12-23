@@ -5,9 +5,9 @@ import AboutSection from "@/components/AboutSection";
 const AboutPage = () => (
   <div className="min-h-screen bg-background">
     <Helmet>
-      <title>About Vishal Kashav | Senior Node.js Backend Engineer</title>
-      <meta name="description" content="Learn about Vishal Kashav — a Senior Backend Engineer with 4+ years of experience in Node.js, AWS, MongoDB, and scalable system design." />
-      <link rel="canonical" href="https://devvishal.lovable.app/about" />
+      <title>About Vishal Kashav | Backend Software Engineer</title>
+      <meta name="description" content="Learn about Vishal Kashav — a Backend Software Engineer with nearly 5 years of experience in Node.js, AWS, MongoDB, and scalable system design." />
+      <link rel="canonical" href="https://vishal.namezivo.com/about" />
     </Helmet>
     <Navbar />
     <div className="pt-20">

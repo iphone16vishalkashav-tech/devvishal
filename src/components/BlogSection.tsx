@@ -13,24 +13,24 @@ const blogPosts = [
   },
   {
     slug: "fyntools-free-online-tools",
-    title: "FynTools: 90+ Free Online Tools for Developers & Businesses",
-    excerpt: "Discover FynTools — a comprehensive suite of 90+ free tools including calculators, converters, generators, and SEO utilities used by 100K+ users worldwide.",
+    title: "FynTools: Free Online Tools for Developers & Businesses",
+    excerpt: "Explore the independent utility platform, including calculators, developer tools, generators and browser-based utilities.",
     date: "2026-03-25",
-    readTime: "10 min read",
+    readTime: "2 min read",
     tags: ["FynTools", "Productivity", "Free Tools"],
   },
   {
     slug: "namezivo-ai-domain-name-generator",
-    title: "Namezivo: AI-Powered Domain Name Generator vs Competitors",
-    excerpt: "How Namezivo uses AI to generate creative domain names with instant availability checking. Compare with Nameboy, LeanDomainSearch, and more.",
+    title: "Namezivo: AI-Powered Domain Name Generator",
+    excerpt: "An overview of domain name suggestions and bulk availability checking.",
     date: "2026-03-22",
-    readTime: "8 min read",
+    readTime: "2 min read",
     tags: ["Namezivo", "AI", "Domains"],
   },
   {
     slug: "what-is-nodejs",
     title: "What is Node.js? A Complete Guide for Beginners",
-    excerpt: "Learn what Node.js is, why it's the #1 choice for backend development, and how it powers real-time apps, APIs, and microservices at scale.",
+    excerpt: "Learn what Node.js is, how it supports backend development, and how it powers real-time apps, APIs, and microservices at scale.",
     date: "2026-03-20",
     readTime: "10 min read",
     tags: ["Node.js", "Guide", "JavaScript"],
@@ -84,7 +84,7 @@ const BlogSection = () => {
             Latest <span className="text-gradient">Articles</span>
           </h2>
           <p className="text-muted-foreground mt-4 max-w-2xl">
-            Insights on Node.js, backend architecture, AWS, and modern web development from a senior engineer's perspective.
+            Insights on Node.js, backend architecture, AWS, and modern web development from a backend engineer's perspective.
           </p>
         </motion.div>
 

@@ -3,27 +3,27 @@ import { motion } from "framer-motion";
 const skillCategories = [
   {
     title: "Backend & APIs",
-    skills: ["Node.js", "Express.js", "RESTful APIs", "JWT Auth", "Webhooks", "Socket.io"],
+    skills: ["JavaScript (ES6+)", "Node.js", "Express.js", "NestJS", "REST APIs", "MVC", "JWT Auth", "Webhooks", "Socket.io"],
   },
   {
     title: "Databases",
-    skills: ["MongoDB", "MySQL", "Redis", "Query Optimization", "Indexing"],
+    skills: ["MongoDB", "MySQL", "Redis", "Elasticsearch", "Query Optimization", "Indexing"],
   },
   {
     title: "DevOps & Cloud",
-    skills: ["AWS (EC2, S3)", "GCP", "Nginx", "Apache", "CI/CD", "PM2", "Linux Admin"],
+    skills: ["AWS (EC2, S3)", "GCP", "Firebase", "Render", "Linux", "Nginx", "Apache", "CI/CD", "GitHub Actions", "PM2", "VPS", "DNS", "cPanel"],
   },
   {
     title: "Processing & Queues",
-    skills: ["Bull Queue", "Background Workers", "Cron Jobs", "Schedulers"],
+    skills: ["Redis Caching", "Bull Queues", "Background Workers", "Cron Jobs", "Schedulers"],
   },
   {
     title: "Tools & Integrations",
-    skills: ["GitHub", "GitLab", "Stripe", "PayPal", "Razorpay", "OpenAI"],
+    skills: ["Git", "GitHub", "GitLab", "Stripe", "PayPal", "Razorpay", "OpenAI API"],
   },
   {
-    title: "Frontend",
-    skills: ["React.js", "Next.js", "jQuery", "AJAX"],
+    title: "Frontend (basic)",
+    skills: ["React.js", "Next.js"],
   },
 ];
 

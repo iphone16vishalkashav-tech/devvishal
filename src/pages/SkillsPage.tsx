@@ -6,8 +6,8 @@ const SkillsPage = () => (
   <div className="min-h-screen bg-background">
     <Helmet>
       <title>Skills & Tech Stack | Vishal Kashav — Node.js, AWS, DevOps</title>
-      <meta name="description" content="Explore Vishal Kashav's tech stack: Node.js, Express.js, MongoDB, MySQL, Redis, AWS EC2/S3, Nginx, PM2, CI/CD, Docker, React.js, and more." />
-      <link rel="canonical" href="https://devvishal.lovable.app/skills" />
+      <meta name="description" content="Explore Vishal Kashav's tech stack: Node.js, Express.js, NestJS, MongoDB, MySQL, Redis, AWS EC2/S3, Nginx, PM2, CI/CD, GitHub Actions, React.js, and more." />
+      <link rel="canonical" href="https://vishal.namezivo.com/skills" />
     </Helmet>
     <Navbar />
     <div className="pt-20">

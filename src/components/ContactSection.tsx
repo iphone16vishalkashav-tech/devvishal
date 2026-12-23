@@ -16,7 +16,7 @@ const ContactSection = () => {
             Let's <span className="text-gradient">Connect</span>
           </h2>
           <p className="text-muted-foreground max-w-md mx-auto">
-            Open to new opportunities and exciting collaborations. Let's build something great together.
+            Available immediately for permanent backend engineering roles. For interviews or recruitment enquiries, contact me directly.
           </p>
         </motion.div>
 
@@ -25,11 +25,11 @@ const ContactSection = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ delay: 0.2 }}
-          className="flex flex-col sm:flex-row gap-4 justify-center items-center"
+          className="flex flex-col sm:flex-row flex-wrap gap-4 justify-center items-center"
         >
           <a
             href="mailto:cqlsysvishal@gmail.com"
-            className="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-primary text-primary-foreground font-mono text-sm font-semibold hover:shadow-[var(--glow-primary)] transition-shadow"
+            className="inline-flex items-center gap-2 px-4 py-3 rounded-lg bg-primary text-primary-foreground font-mono text-sm font-semibold hover:shadow-[var(--glow-primary)] transition-shadow"
           >
             <Mail className="w-4 h-4" /> cqlsysvishal@gmail.com
           </a>
@@ -56,7 +56,7 @@ const ContactSection = () => {
           transition={{ delay: 0.4 }}
           className="mt-8 flex items-center justify-center gap-2 text-sm text-muted-foreground"
         >
-          <MapPin className="w-4 h-4" /> Himachal Pradesh, India
+          <MapPin className="w-4 h-4" /> Una, Himachal Pradesh, India
         </motion.div>
       </div>
     </section>
